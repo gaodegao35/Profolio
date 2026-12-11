@@ -31,6 +31,10 @@ Then open http://localhost:8000.
 
 Import this repository in Vercel with the framework preset "Other" and no build command. `vercel.json` turns on clean URLs, so `calculus.html` is served at `/calculus`.
 
+## Search engines
+
+Every page asks search engines not to list the site: a `noindex` meta tag in each page and an `X-Robots-Tag` header set in `vercel.json`. `robots.txt` still allows crawling, because a crawler has to load a page to see that rule. To make the site searchable again, remove the meta tag from each page and the `headers` block from `vercel.json`.
+
 ## Credits
 
 - The avatar turnaround (`assets/turn.webp`) was rendered from a 3D model generated with [Tripo AI](https://www.tripo3d.ai) from an illustration of mine. The model is shared under CC BY 4.0.

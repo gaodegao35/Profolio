@@ -1,0 +1,4 @@
+# This site asks search engines not to list it (see the noindex rule on every page).
+# Crawling stays allowed on purpose: a crawler has to load a page to see that rule.
+User-agent: *
+Allow: /
