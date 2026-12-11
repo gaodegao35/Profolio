@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Intelligent Scrolling · Gaode Gao</title>
+<meta name="description" content="An AI-assisted scrollbar for long documents and long AI chats, tested in 20 moderated sessions.">
+<meta property="og:title" content="Intelligent Scrolling · Gaode Gao">
+<meta property="og:description" content="An AI-assisted scrollbar for long documents and long AI chats, tested in 20 moderated sessions.">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFFFF}
+a{color:#1D1D1F}a:hover{color:#0066CC}
+h2{font-family:'Inter Tight',Inter,system-ui,sans-serif;font-weight:600;font-size:40px;letter-spacing:-0.035em;margin:0;line-height:1.05}
+h3{font-family:'Inter Tight',Inter,system-ui,sans-serif;font-weight:700;font-size:20px;letter-spacing:-0.015em;margin:0;line-height:1.2}
+</style>
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<div style="font-family: 'Inter Tight', Inter, system-ui, sans-serif; color: #1D1D1F; background: #FFFFFF; font-size: 17px; line-height: 1.6; -webkit-font-smoothing: antialiased">
+<header style="position: sticky; top: 16px; z-index: 20; display: flex; justify-content: center; padding: 16px 24px 0; pointer-events: none">
+<div style="pointer-events: auto; display: flex; flex-wrap: wrap; align-items: center; gap: 28px; padding: 8px 10px 8px 22px; border-radius: 999px; background: rgba(255,255,255,0.78); backdrop-filter: saturate(180%) blur(18px); border: 1px solid rgba(0,0,0,0.14); box-shadow: 0 8px 28px rgba(0,0,0,0.08)">
+<a href="./" style="font-family: 'Instrument Serif', 'Times New Roman', serif; font-style: italic; font-size: 24px; line-height: 1; color: #1D1D1F; text-decoration: none">gaode gao</a>
+<a href="./#work" style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.06em; color: #424245; text-decoration: none">← ALL WORK</a>
+<a href="./#contact" style="display: flex; align-items: center; gap: 8px; padding: 9px 16px; border-radius: 999px; background: #1D1D1F; color: #FFFFFF; font-size: 14px; font-weight: 600; text-decoration: none"><span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #5BD68A"></span>Say hello</a>
+</div>
+</header>
+<section style="max-width: 1120px; margin: 0 auto; padding: 72px 40px 0; display: flex; flex-direction: column; gap: 24px">
+<p style="margin: 0; display: flex; align-items: center; gap: 8px; font-family: JetBrains Mono, ui-monospace, Menlo, monospace; font-size: 12px; font-weight: 500; letter-spacing: 0.08em; color: #1D1D1F"><span aria-hidden="true" style="width: 9px; height: 9px; border-radius: 50%; background: #1F8A84"></span>EYES · AI IN EVERYDAY UI · CASE STUDY</p>
+<h1 style="margin: 0; font-family: 'Inter Tight', Inter, system-ui, sans-serif; font-weight: 700; font-size: clamp(44px, 6vw, 80px); line-height: 0.98; letter-spacing: -0.045em">Intelligent Scrolling</h1>
+<p style="margin: 0; max-width: 760px; font-size: 22px; line-height: 1.5; color: #424245">What if the scrollbar knew what was on the page? An AI-assisted scrollbar for long documents and long AI chats: it labels each part, previews it on hover, searches by meaning, and lets you undo every jump.</p>
+<dl style="margin: 16px 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 24px; padding: 24px 0; border-top: 1px solid rgba(0,0,0,0.14); border-bottom: 1px solid rgba(0,0,0,0.14); font-size: 15px; line-height: 1.5">
+<div><dt style="font-family: JetBrains Mono, ui-monospace, Menlo, monospace; font-size: 11px; letter-spacing: 0.08em; color: #6E6E73">MY ROLE</dt><dd style="margin: 6px 0 0; font-weight: 500">Sole designer, researcher &amp; developer</dd></div>
+<div><dt style="font-family: JetBrains Mono, ui-monospace, Menlo, monospace; font-size: 11px; letter-spacing: 0.08em; color: #6E6E73">TIMELINE</dt><dd style="margin: 6px 0 0; font-weight: 500">Sep 15 – Dec 9, 2026 · HCII independent study</dd></div>
+<div><dt style="font-family: JetBrains Mono, ui-monospace, Menlo, monospace; font-size: 11px; letter-spacing: 0.08em; color: #6E6E73">ADVISORS</dt><dd style="margin: 6px 0 0; font-weight: 500">Brad Myers &amp; Dan Saffer</dd></div>
+<div><dt style="font-family: JetBrains Mono, ui-monospace, Menlo, monospace; font-size: 11px; letter-spacing: 0.08em; color: #6E6E73">STUDY</dt><dd style="margin: 6px 0 0; font-weight: 500">IRB-approved · 20 moderated sessions</dd></div>
+<div><dt style="font-family: JetBrains Mono, ui-monospace, Menlo, monospace; font-size: 11px; letter-spacing: 0.08em; color: #6E6E73">BUILT WITH</dt><dd style="margin: 6px 0 0; font-weight: 500">Vanilla JavaScript · Claude API · Vercel</dd></div>
+<div><dt style="font-family: JetBrains Mono, ui-monospace, Menlo, monospace; font-size: 11px; letter-spacing: 0.08em; color: #6E6E73">LINKS</dt><dd style="margin: 6px 0 0; font-weight: 500"><a href="https://scroll-delta-beige.vercel.app">Live app</a> · <a href="https://github.com/gaodegao35/AI-Widget---Scroll">GitHub</a> · <a href="https://youtu.be/CWzvOX678_I">Demo video</a> · <a href="https://medium.com/@gaodegao35/66651d66b93b">Write-up</a></dd></div>
+</dl>
+</section>
+<section style="max-width: 1200px; margin: 0 auto; padding: 48px 40px 0">
+<div class="stage" style="border-radius: 32px; background: #F5F5F7; padding: 56px 56px 0; overflow: hidden; display: flex; justify-content: center; gap: 32px; flex-wrap: wrap">
+<div style="width: 100%; border-radius: 16px 16px 0 0; overflow: hidden; background: #FFFFFF; box-shadow: 0 16px 48px rgba(0,0,0,0.16)"><div aria-hidden="true" style="height: 32px; display: flex; gap: 7px; align-items: center; padding: 0 14px; background: #F5F5F7; border-bottom: 1px solid rgba(0,0,0,0.14)"><span style="width: 10px; height: 10px; border-radius: 50%; background: #D2D2D7"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #D2D2D7"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #D2D2D7"></span></div><img src="assets/scroll-doc.webp" alt="A long article with the color-coded rail replacing the scrollbar, the search box and Back/Forward" style="width: 100%; display: block"></div>
+</div>
+</section>
+<section aria-label="Summary" style="max-width: 1120px; margin: 0 auto; padding: 72px 40px 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 20px">
+<div style="background: #FFFFFF; border: 1px solid rgba(0,0,0,0.14); border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 10px"><p style="margin: 0; font-family: JetBrains Mono, ui-monospace, Menlo, monospace; font-size: 12px; font-weight: 500; letter-spacing: 0.08em; color: #6E6E73">THE PROBLEM</p><p style="margin: 0">A scrollbar shows where you are, never what is there. In long AI chats, people told me they would rather ask the model again than scroll back, which costs time and tokens and may not give the same answer.</p></div>
+<div style="background: #FFFFFF; border: 1px solid rgba(0,0,0,0.14); border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 10px"><p style="margin: 0; font-family: JetBrains Mono, ui-monospace, Menlo, monospace; font-size: 12px; font-weight: 500; letter-spacing: 0.08em; color: #6E6E73">WHAT I DID</p><p style="margin: 0">Designed and built the widget, wrote the IRB protocol, moderated 20 think-aloud sessions, and redesigned the controls from what I saw.</p></div>
+<div style="background: #FFFFFF; border: 1px solid rgba(0,0,0,0.14); border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 10px"><p style="margin: 0; font-family: JetBrains Mono, ui-monospace, Menlo, monospace; font-size: 12px; font-weight: 500; letter-spacing: 0.08em; color: #6E6E73">WHAT I LEARNED</p><p style="margin: 0">The idea landed; the controls didn’t. People understood a scrollbar that labels and color-codes each part, but most missed or misread the buttons around it.</p></div>
+</section>
+<section style="max-width: 1120px; margin: 0 auto; padding: 96px 40px 0; display: flex; flex-wrap: wrap; gap: 32px">
+<p style="flex: 0 0 180px; margin: 0; display: flex; align-items: baseline; gap: 8px; font-family: JetBrains Mono, ui-monospace, Menlo, monospace; font-size: 12px; font-weight: 500; letter-spacing: 0.08em; color: #1D1D1F"><span aria-hidden="true" style="width: 8px; height: 8px; flex: none; border-radius: 50%; background: #1F8A84"></span><span>01 · THE PRINCIPLE</span></p>
+<div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<h2>AI only where meaning matters</h2>
+<p style="margin: 0; color: #424245">AI writes the labels, the previews and the meaning-based search results. Everything you steer with works without AI, so a slow or wrong AI answer never breaks the basics. Tokens are spent only where they save clicks.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 12px">
+<div style="background: #FFFFFF; border: 1px solid rgba(0,0,0,0.14); border-radius: 20px; padding: 22px; display: flex; flex-direction: column; gap: 6px"><h3>Rail and outline</h3><p style="margin: 0; font-size: 15px; color: #424245">AI writes the labels, once, when the page loads. The colors come from the page itself.</p></div>
+<div style="background: #FFFFFF; border: 1px solid rgba(0,0,0,0.14); border-radius: 20px; padding: 22px; display: flex; flex-direction: column; gap: 6px"><h3>Hover preview</h3><p style="margin: 0; font-size: 15px; color: #424245">AI writes one sentence on the first hover. After that it is reused.</p></div>
+<div style="background: #FFFFFF; border: 1px solid rgba(0,0,0,0.14); border-radius: 20px; padding: 22px; display: flex; flex-direction: column; gap: 6px"><h3>Search</h3><p style="margin: 0; font-size: 15px; color: #424245">Exact words uses no AI. Only the Related tab asks the model.</p></div>
+<div style="background: #FFFFFF; border: 1px solid rgba(0,0,0,0.14); border-radius: 20px; padding: 22px; display: flex; flex-direction: column; gap: 6px"><h3>Back / Forward</h3><p style="margin: 0; font-size: 15px; color: #424245">No AI at all.</p></div>
+</div>
+</div>
+</section>
+<section style="max-width: 1120px; margin: 0 auto; padding: 96px 40px 0; display: flex; flex-wrap: wrap; gap: 32px">
+<p style="flex: 0 0 180px; margin: 0; display: flex; align-items: baseline; gap: 8px; font-family: JetBrains Mono, ui-monospace, Menlo, monospace; font-size: 12px; font-weight: 500; letter-spacing: 0.08em; color: #1D1D1F"><span aria-hidden="true" style="width: 8px; height: 8px; flex: none; border-radius: 50%; background: #1F8A84"></span><span>02 · HOW IT EVOLVED</span></p>
+<div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<h2>Eight features, then four</h2>
+<div data-viewer="2" style="display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start">
+<div role="tablist" aria-label="Versions of Intelligent Scrolling" style="flex: 1 1 240px; max-width: 320px; display: flex; flex-direction: column; gap: 8px">
+
+<button type="button" data-tab role="tab" aria-selected="true" style="display: flex; flex-direction: column; gap: 4px; text-align: left; padding: 14px 16px; border-radius: 16px; cursor: pointer; font-family: inherit; background: #FFFFFF; border: 1.5px solid #1F8A84; box-shadow: 0 6px 18px rgba(0,0,0,0.08);"><span style="font-family: JetBrains Mono, ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.08em; color: #6E6E73">SEP</span><span style="font-size: 16px; font-weight: 600; color: #1D1D1F">Version 0 · about eight features</span><span style="font-size: 14px; line-height: 1.5; color: #424245">A marker rail beside the real scrollbar, find by meaning, a speed ticker, waypoints, pins and reference chips. Only two needed AI.</span></button>
+
+<button type="button" data-tab role="tab" aria-selected="false" style="display: flex; flex-direction: column; gap: 4px; text-align: left; padding: 14px 16px; border-radius: 16px; cursor: pointer; font-family: inherit; background: transparent; border: 1.5px solid transparent;"><span style="font-family: JetBrains Mono, ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.08em; color: #6E6E73">OCT</span><span style="font-size: 16px; font-weight: 600; color: #1D1D1F">Version 1 · four features</span><span style="font-size: 14px; line-height: 1.5; color: #424245">The rail becomes the scrollbar. Segments are sized by content and colored by type; AI writes the labels.</span></button>
+
+<button type="button" data-tab role="tab" aria-selected="false" style="display: flex; flex-direction: column; gap: 4px; text-align: left; padding: 14px 16px; border-radius: 16px; cursor: pointer; font-family: inherit; background: transparent; border: 1.5px solid transparent;"><span style="font-family: JetBrains Mono, ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.08em; color: #6E6E73">NOV</span><span style="font-size: 16px; font-weight: 600; color: #1D1D1F">Version 2 · the build I tested</span><span style="font-size: 14px; line-height: 1.5; color: #424245">Much longer pages, an outline that opens on click, Previous spot and Next spot.</span></button>
+
+<button type="button" data-tab role="tab" aria-selected="false" style="display: flex; flex-direction: column; gap: 4px; text-align: left; padding: 14px 16px; border-radius: 16px; cursor: pointer; font-family: inherit; background: transparent; border: 1.5px solid transparent;"><span style="font-family: JetBrains Mono, ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.08em; color: #6E6E73">DEC</span><span style="font-size: 16px; font-weight: 600; color: #1D1D1F">Version 3 · final</span><span style="font-size: 14px; line-height: 1.5; color: #424245">A visible arrow for the outline, Exact and Related search tabs, Back and Forward.</span></button>
+
+</div>
+<figure style="flex: 999 1 560px; min-width: 0; margin: 0; display: flex; flex-direction: column; gap: 10px">
+<div style="border-radius: 14px; overflow: hidden; background: #FFFFFF; box-shadow: 0 16px 48px rgba(0,0,0,0.14); border: 1px solid rgba(0,0,0,0.14)">
+<div aria-hidden="true" style="height: 30px; display: flex; gap: 7px; align-items: center; padding: 0 14px; background: #F5F5F7; border-bottom: 1px solid rgba(0,0,0,0.14)"><span style="width: 10px; height: 10px; border-radius: 50%; background: #D2D2D7"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #D2D2D7"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #D2D2D7"></span></div>
+<img data-vimg src="assets/sv0.webp" alt="September prototype: a long generated document with a thin rail of small colored markers beside the scrollbar" style="width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top left; display: block">
+</div>
+<figcaption data-vcap style="font-size: 14px; color: #6E6E73">September: small markers beside the browser’s own scrollbar. Captured from the Sep 30 commit.</figcaption>
+</figure>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 400px), 1fr)); gap: 12px; align-items: start">
+<blockquote style="margin: 0; background: #F5F5F7; border-left: 3px solid #1F8A84; border-radius: 4px 16px 16px 4px; padding: 18px 20px; display: flex; flex-direction: column; gap: 8px"><p style="margin: 0; font-size: 16px; color: #1D1D1F">“Breadth was traded for depth. Eight features where AI was a garnish became four where AI is the mechanism.”</p><footer style="font-size: 13px; color: #6E6E73">From my midterm post, October 2026</footer></blockquote>
+</div>
+</div>
+</section>
+<section style="max-width: 1120px; margin: 0 auto; padding: 96px 40px 0; display: flex; flex-wrap: wrap; gap: 32px">
+<p style="flex: 0 0 180px; margin: 0; display: flex; align-items: baseline; gap: 8px; font-family: JetBrains Mono, ui-monospace, Menlo, monospace; font-size: 12px; font-weight: 500; letter-spacing: 0.08em; color: #1D1D1F"><span aria-hidden="true" style="width: 8px; height: 8px; flex: none; border-radius: 50%; background: #1F8A84"></span><span>03 · THE STUDY</span></p>
+<div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<h2>Twenty sessions on two very different pages</h2>
+<dl style="margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 12px; font-size: 15px">
+<div style="background: #FFFFFF; border: 1px solid rgba(0,0,0,0.14); border-radius: 20px; padding: 20px"><dt style="color: #6E6E73">Format</dt><dd style="margin: 4px 0 0; font-weight: 600">20 one-on-one think-aloud sessions, about 45 minutes each</dd></div>
+<div style="background: #FFFFFF; border: 1px solid rgba(0,0,0,0.14); border-radius: 20px; padding: 20px"><dt style="color: #6E6E73">Build tested</dt><dd style="margin: 4px 0 0; font-weight: 600">The November build (version 2)</dd></div>
+<div style="background: #FFFFFF; border: 1px solid rgba(0,0,0,0.14); border-radius: 20px; padding: 20px"><dt style="color: #6E6E73">Ethics</dt><dd style="margin: 4px 0 0; font-weight: 600">IRB-approved; fictional pages; nothing stored</dd></div>
+<div style="background: #FFFFFF; border: 1px solid rgba(0,0,0,0.14); border-radius: 20px; padding: 20px"><dt style="color: #6E6E73">In each session</dt><dd style="margin: 4px 0 0; font-weight: 600">I moderated; Monica Xu took notes</dd></div>
+</dl>
+<p style="margin: 0; color: #424245">The chat page stands in for a conversation people roughly remember, so it tests getting back to things. The article is new to everyone, so it tests finding your way in. The same widget runs on both.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 12px">
+<div style="background: #FFFFFF; border: 1px solid rgba(0,0,0,0.14); border-radius: 20px; padding: 22px; display: flex; flex-direction: column; gap: 6px"><span style="font-family: 'Inter Tight', Inter, system-ui, sans-serif; font-weight: 700; font-size: 48px; line-height: 1; letter-spacing: -0.045em; color: #1D1D1F">16<span style="font-size: 18px; font-weight: 500; color: #6E6E73"> of 20</span></span><span style="font-size: 15px; color: #424245">misread “Previous spot” and “Next spot”. Several thought they stepped through search results.</span></div>
+<div style="background: #FFFFFF; border: 1px solid rgba(0,0,0,0.14); border-radius: 20px; padding: 22px; display: flex; flex-direction: column; gap: 6px"><span style="font-family: 'Inter Tight', Inter, system-ui, sans-serif; font-weight: 700; font-size: 48px; line-height: 1; letter-spacing: -0.045em; color: #1D1D1F">13<span style="font-size: 18px; font-weight: 500; color: #6E6E73"> of 20</span></span><span style="font-size: 15px; color: #424245">never found how to open the outline.</span></div>
+<div style="background: #FFFFFF; border: 1px solid rgba(0,0,0,0.14); border-radius: 20px; padding: 22px; display: flex; flex-direction: column; gap: 6px"><span style="font-family: 'Inter Tight', Inter, system-ui, sans-serif; font-weight: 700; font-size: 48px; line-height: 1; letter-spacing: -0.045em; color: #1D1D1F">10<span style="font-size: 18px; font-weight: 500; color: #6E6E73"> of 20</span></span><span style="font-size: 15px; color: #424245">assumed search was plain Cmd+F, so they never typed a sentence.</span></div>
+<div style="background: #FFFFFF; border: 1px solid rgba(0,0,0,0.14); border-radius: 20px; padding: 22px; display: flex; flex-direction: column; gap: 6px"><span style="font-family: 'Inter Tight', Inter, system-ui, sans-serif; font-weight: 700; font-size: 48px; line-height: 1; letter-spacing: -0.045em; color: #1D1D1F">5<span style="font-size: 18px; font-weight: 500; color: #6E6E73"> of 20</span></span><span style="font-size: 15px; color: #424245">mentioned the 4–5 second waits for AI.</span></div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 12px; align-items: start">
+<blockquote style="margin: 0; background: #F5F5F7; border-left: 3px solid #1F8A84; border-radius: 4px 16px 16px 4px; padding: 18px 20px; display: flex; flex-direction: column; gap: 8px"><p style="margin: 0; font-size: 16px; color: #1D1D1F">“I only noticed that I can expand this, use this icon when you mention this.”</p><footer style="font-size: 13px; color: #6E6E73">Participant, on the outline</footer></blockquote>
+<blockquote style="margin: 0; background: #F5F5F7; border-left: 3px solid #1F8A84; border-radius: 4px 16px 16px 4px; padding: 18px 20px; display: flex; flex-direction: column; gap: 8px"><p style="margin: 0; font-size: 16px; color: #1D1D1F">“If it doesn’t look like an AI-enhanced searching bar, it’s like the normal searching bar.”</p><footer style="font-size: 13px; color: #6E6E73">Participant, on search</footer></blockquote>
+<blockquote style="margin: 0; background: #F5F5F7; border-left: 3px solid #1F8A84; border-radius: 4px 16px 16px 4px; padding: 18px 20px; display: flex; flex-direction: column; gap: 8px"><p style="margin: 0; font-size: 16px; color: #1D1D1F">“I don’t want AI to generate again because this will make the chat history longer and it will also [cost] my token[s].”</p><footer style="font-size: 13px; color: #6E6E73">Participant, on asking the model again</footer></blockquote>
+<blockquote style="margin: 0; background: #F5F5F7; border-left: 3px solid #1F8A84; border-radius: 4px 16px 16px 4px; padding: 18px 20px; display: flex; flex-direction: column; gap: 8px"><p style="margin: 0; font-size: 16px; color: #1D1D1F">“I think it’s easier for me to like scan the title of each part of the chat history.”</p><footer style="font-size: 13px; color: #6E6E73">Participant, on the labels</footer></blockquote>
+</div>
+</div>
+</section>
+<section style="max-width: 1120px; margin: 0 auto; padding: 96px 40px 0; display: flex; flex-wrap: wrap; gap: 32px">
+<p style="flex: 0 0 180px; margin: 0; display: flex; align-items: baseline; gap: 8px; font-family: JetBrains Mono, ui-monospace, Menlo, monospace; font-size: 12px; font-weight: 500; letter-spacing: 0.08em; color: #1D1D1F"><span aria-hidden="true" style="width: 8px; height: 8px; flex: none; border-radius: 50%; background: #1F8A84"></span><span>04 · FINDINGS</span></p>
+<div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<h2>What the sessions showed</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 12px">
+<div style="background: #FFFFFF; border: 1px solid rgba(0,0,0,0.14); border-radius: 20px; padding: 22px; display: flex; flex-direction: column; gap: 6px"><h3>The idea landed; the controls didn’t</h3><p style="margin: 0; font-size: 15px; color: #424245">People understood a scrollbar that labels and color-codes each part. The problems were about finding and reading the controls, not about what the tool could do.</p></div>
+<div style="background: #FFFFFF; border: 1px solid rgba(0,0,0,0.14); border-radius: 20px; padding: 22px; display: flex; flex-direction: column; gap: 6px"><h3>Each page favored a different feature</h3><p style="margin: 0; font-size: 15px; color: #424245">The outline helped most on the unfamiliar article. Related search helped most in the familiar chat, where people could describe what they remembered.</p></div>
+<div style="background: #FFFFFF; border: 1px solid rgba(0,0,0,0.14); border-radius: 20px; padding: 22px; display: flex; flex-direction: column; gap: 6px"><h3>Back and Forward rarely mattered</h3><p style="margin: 0; font-size: 15px; color: #424245">On these pages people seldom needed them, though they expected to on much longer ones. I kept them as the undo for every jump.</p></div>
+<div style="background: #FFFFFF; border: 1px solid rgba(0,0,0,0.14); border-radius: 20px; padding: 22px; display: flex; flex-direction: column; gap: 6px"><h3>The real competitor is “just ask again”</h3><p style="margin: 0; font-size: 15px; color: #424245">The tool wins when someone wants the original passage back, such as the exact code, table or decision, and not a fresh answer.</p></div>
+</div>
+</div>
+</section>
+<section style="max-width: 1120px; margin: 0 auto; padding: 96px 40px 0; display: flex; flex-wrap: wrap; gap: 32px">
+<p style="flex: 0 0 180px; margin: 0; display: flex; align-items: baseline; gap: 8px; font-family: JetBrains Mono, ui-monospace, Menlo, monospace; font-size: 12px; font-weight: 500; letter-spacing: 0.08em; color: #1D1D1F"><span aria-hidden="true" style="width: 8px; height: 8px; flex: none; border-radius: 50%; background: #1F8A84"></span><span>05 · REDESIGN</span></p>
+<div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<h2>Each change answers one finding</h2>
+<article style="background: #FFFFFF; border: 1px solid rgba(0,0,0,0.14); border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 16px">
+<h3>The controls, before and after the sessions</h3>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 12px">
+<figure style="margin: 0; border-radius: 16px; background: #F5F5F7; padding: 16px; display: flex; flex-direction: column; gap: 10px"><figcaption style="font-family: JetBrains Mono, ui-monospace, Menlo, monospace; font-size: 11px; letter-spacing: 0.08em; color: #6E6E73">TESTED · NOVEMBER BUILD</figcaption><img src="assets/sv2.webp" alt="November build: Previous spot and Next spot buttons in the title bar, a search box, and a small menu icon above the rail" style="width: 100%; border-radius: 10px; border: 1px solid rgba(0,0,0,0.14); display: block"></figure>
+<figure style="margin: 0; border-radius: 16px; background: #FFFFFF; border: 1px solid rgba(0,0,0,0.14); padding: 16px; display: flex; flex-direction: column; gap: 10px"><figcaption style="font-family: JetBrains Mono, ui-monospace, Menlo, monospace; font-size: 11px; letter-spacing: 0.08em; color: #1D1D1F">FINAL · DECEMBER 1</figcaption><img src="assets/scroll-search.webp" alt="Final build: Back and Forward as a bubble under the title, and a search panel with Exact words and Related tabs" style="width: 100%; border-radius: 10px; border: 1px solid rgba(0,0,0,0.14); display: block"></figure>
+</div>
+<p style="margin: 0; font-size: 15px; color: #424245"><strong style="color: #1D1D1F">What changed:</strong> Back and Forward replaced Previous spot and Next spot and moved under the title. Search gained two tabs. The outline got a visible arrow.</p>
+<p style="margin: 0; font-size: 15px; color: #424245"><strong style="color: #1D1D1F">Why:</strong> Each of these answers one of the counts above. The final build has not been tested again yet.</p>
+</article>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 400px), 1fr)); gap: 12px; align-items: start">
+<article style="background: #FFFFFF; border: 1px solid rgba(0,0,0,0.14); border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 8px">
+<span style="display: flex; align-items: center; gap: 8px; font-family: JetBrains Mono, ui-monospace, Menlo, monospace; font-size: 11px; letter-spacing: 0.08em; color: #6E6E73"><span aria-hidden="true" style="width: 7px; height: 7px; border-radius: 50%; background: #1F8A84"></span>13 OF 20</span>
+<h3>A visible arrow opens the outline</h3>
+<p style="margin: 0; font-size: 15px; color: #424245">A ‹ arrow sits on the rail, with a one-time hint when the labels are ready.</p>
+<p style="margin: 0; font-size: 15px; color: #424245"><strong style="color: #1D1D1F">Why:</strong> Most people never found the small icon that opened the outline.</p>
+</article>
+<article style="background: #FFFFFF; border: 1px solid rgba(0,0,0,0.14); border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 8px">
+<span style="display: flex; align-items: center; gap: 8px; font-family: JetBrains Mono, ui-monospace, Menlo, monospace; font-size: 11px; letter-spacing: 0.08em; color: #6E6E73"><span aria-hidden="true" style="width: 7px; height: 7px; border-radius: 50%; background: #1F8A84"></span>10 OF 20</span>
+<h3>One search box, two tabs</h3>
+<p style="margin: 0; font-size: 15px; color: #424245">Exact words is the default: instant, as you type, no AI. ✦ Related finds the same idea in other words, best match first, with a “Why it matched” line.</p>
+<p style="margin: 0; font-size: 15px; color: #424245"><strong style="color: #1D1D1F">Why:</strong> Half the participants assumed search was Cmd+F. Naming the AI tab tells them a sentence will work, and keeps exact search free and instant.</p>
+</article>
+<article style="background: #FFFFFF; border: 1px solid rgba(0,0,0,0.14); border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 8px">
+<span style="display: flex; align-items: center; gap: 8px; font-family: JetBrains Mono, ui-monospace, Menlo, monospace; font-size: 11px; letter-spacing: 0.08em; color: #6E6E73"><span aria-hidden="true" style="width: 7px; height: 7px; border-radius: 50%; background: #1F8A84"></span>16 OF 20</span>
+<h3>Back and Forward, with tooltips</h3>
+<p style="margin: 0; font-size: 15px; color: #424245">Renamed, shown as a floating bubble, with tooltips on the first three hovers only.</p>
+<p style="margin: 0; font-size: 15px; color: #424245"><strong style="color: #1D1D1F">Why:</strong> “Previous spot” read as “previous search result” or “previous message”. Back and Forward borrow a meaning people already know.</p>
+</article>
+<article style="background: #FFFFFF; border: 1px solid rgba(0,0,0,0.14); border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 8px">
+<span style="display: flex; align-items: center; gap: 8px; font-family: JetBrains Mono, ui-monospace, Menlo, monospace; font-size: 11px; letter-spacing: 0.08em; color: #6E6E73"><span aria-hidden="true" style="width: 7px; height: 7px; border-radius: 50%; background: #1F8A84"></span>FROM A PARTICIPANT</span>
+<h3>A place is saved only if you stayed, then left</h3>
+<p style="margin: 0; font-size: 15px; color: #424245">A spot is saved on every jump, and wherever you stay 3 seconds and then scroll more than a screen away.</p>
+<p style="margin: 0; font-size: 15px; color: #424245"><strong style="color: #1D1D1F">Why:</strong> One participant pointed out that if you walk away for coffee, the tool saves a place you never read. In early testing, a 1-second rule made Back impossible to predict.</p>
+</article>
+<article style="background: #FFFFFF; border: 1px solid rgba(0,0,0,0.14); border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 8px">
+<span style="display: flex; align-items: center; gap: 8px; font-family: JetBrains Mono, ui-monospace, Menlo, monospace; font-size: 11px; letter-spacing: 0.08em; color: #6E6E73"><span aria-hidden="true" style="width: 7px; height: 7px; border-radius: 50%; background: #1F8A84"></span>FROM A PARTICIPANT</span>
+<h3>Every jump shows where you landed</h3>
+<p style="margin: 0; font-size: 15px; color: #424245">The target passage is highlighted after any jump.</p>
+<p style="margin: 0; font-size: 15px; color: #424245"><strong style="color: #1D1D1F">Why:</strong> Without it, people arrived in the right place and still had to hunt for the sentence.</p>
+</article>
+<article style="background: #FFFFFF; border: 1px solid rgba(0,0,0,0.14); border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 8px">
+<span style="display: flex; align-items: center; gap: 8px; font-family: JetBrains Mono, ui-monospace, Menlo, monospace; font-size: 11px; letter-spacing: 0.08em; color: #6E6E73"><span aria-hidden="true" style="width: 7px; height: 7px; border-radius: 50%; background: #1F8A84"></span>5 OF 20</span>
+<h3>Shorter, saved previews</h3>
+<p style="margin: 0; font-size: 15px; color: #424245">One sentence of at most 20 words, written on the first hover and kept. The preview stays open when the cursor moves onto it.</p>
+<p style="margin: 0; font-size: 15px; color: #424245"><strong style="color: #1D1D1F">Why:</strong> Waiting 4–5 seconds each time is a real cost, and one participant’s preview vanished as they tried to read it.</p>
+</article>
+<article style="background: #FFFFFF; border: 1px solid rgba(0,0,0,0.14); border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 8px">
+<span style="display: flex; align-items: center; gap: 8px; font-family: JetBrains Mono, ui-monospace, Menlo, monospace; font-size: 11px; letter-spacing: 0.08em; color: #6E6E73"><span aria-hidden="true" style="width: 7px; height: 7px; border-radius: 50%; background: #1F8A84"></span>SCOPE</span>
+<h3>Three things removed</h3>
+<p style="margin: 0; font-size: 15px; color: #424245">Select-to-search, pins on the scrollbar, and pictures inside previews.</p>
+<p style="margin: 0; font-size: 15px; color: #424245"><strong style="color: #1D1D1F">Why:</strong> Each added a control to learn without answering a finding. Fewer controls are easier to discover.</p>
+</article>
+<article style="background: #FFFFFF; border: 1px solid rgba(0,0,0,0.14); border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 8px">
+<span style="display: flex; align-items: center; gap: 8px; font-family: JetBrains Mono, ui-monospace, Menlo, monospace; font-size: 11px; letter-spacing: 0.08em; color: #6E6E73"><span aria-hidden="true" style="width: 7px; height: 7px; border-radius: 50%; background: #1F8A84"></span>OCTOBER</span>
+<h3>Eight features cut to four</h3>
+<p style="margin: 0; font-size: 15px; color: #424245">After early testing in class I kept the scrollbar, search, previews and Back.</p>
+<p style="margin: 0; font-size: 15px; color: #424245"><strong style="color: #1D1D1F">Why:</strong> Only two of the eight features depended on AI, and an instructor’s note stayed with me: if it takes more clicks than usual, people won’t use it.</p>
+</article>
+</div>
+</div>
+</section>
+<section style="max-width: 1120px; margin: 0 auto; padding: 96px 40px 0; display: flex; flex-wrap: wrap; gap: 32px">
+<p style="flex: 0 0 180px; margin: 0; display: flex; align-items: baseline; gap: 8px; font-family: JetBrains Mono, ui-monospace, Menlo, monospace; font-size: 12px; font-weight: 500; letter-spacing: 0.08em; color: #1D1D1F"><span aria-hidden="true" style="width: 8px; height: 8px; flex: none; border-radius: 50%; background: #1F8A84"></span><span>06 · THE FINAL DESIGN</span></p>
+<div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<h2>Four features</h2>
+<div data-viewer="1" style="display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start">
+<div role="tablist" aria-label="Intelligent Scrolling features" style="flex: 1 1 240px; max-width: 320px; display: flex; flex-direction: column; gap: 8px">
+
+<button type="button" data-tab role="tab" aria-selected="true" style="display: flex; flex-direction: column; gap: 4px; text-align: left; padding: 14px 16px; border-radius: 16px; cursor: pointer; font-family: inherit; background: #FFFFFF; border: 1.5px solid #1F8A84; box-shadow: 0 6px 18px rgba(0,0,0,0.08);"><span style="font-family: JetBrains Mono, ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.08em; color: #6E6E73">01</span><span style="font-size: 16px; font-weight: 600; color: #1D1D1F">Labeled rail</span><span style="font-size: 14px; line-height: 1.5; color: #424245">The rail replaces the scrollbar; each mark is one part, colored by content type.</span></button>
+
+<button type="button" data-tab role="tab" aria-selected="false" style="display: flex; flex-direction: column; gap: 4px; text-align: left; padding: 14px 16px; border-radius: 16px; cursor: pointer; font-family: inherit; background: transparent; border: 1.5px solid transparent;"><span style="font-family: JetBrains Mono, ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.08em; color: #6E6E73">02</span><span style="font-size: 16px; font-weight: 600; color: #1D1D1F">Long AI chats</span><span style="font-size: 14px; line-height: 1.5; color: #424245">The same rail on a 60-message chat, where code and tables are easy to lose.</span></button>
+
+<button type="button" data-tab role="tab" aria-selected="false" style="display: flex; flex-direction: column; gap: 4px; text-align: left; padding: 14px 16px; border-radius: 16px; cursor: pointer; font-family: inherit; background: transparent; border: 1.5px solid transparent;"><span style="font-family: JetBrains Mono, ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.08em; color: #6E6E73">03</span><span style="font-size: 16px; font-weight: 600; color: #1D1D1F">Search, two ways</span><span style="font-size: 14px; line-height: 1.5; color: #424245">Exact words runs instantly with no AI; ✦ Related asks the AI for passages with the same meaning.</span></button>
+
+<button type="button" data-tab role="tab" aria-selected="false" style="display: flex; flex-direction: column; gap: 4px; text-align: left; padding: 14px 16px; border-radius: 16px; cursor: pointer; font-family: inherit; background: transparent; border: 1.5px solid transparent;"><span style="font-family: JetBrains Mono, ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.08em; color: #6E6E73">04</span><span style="font-size: 16px; font-weight: 600; color: #1D1D1F">Back and Forward</span><span style="font-size: 14px; line-height: 1.5; color: #424245">Return to where you jumped from or lingered, then undo it.</span></button>
+
+</div>
+<figure style="flex: 999 1 560px; min-width: 0; margin: 0; display: flex; flex-direction: column; gap: 10px">
+<div style="border-radius: 14px; overflow: hidden; background: #FFFFFF; box-shadow: 0 16px 48px rgba(0,0,0,0.14); border: 1px solid rgba(0,0,0,0.14)">
+<div aria-hidden="true" style="height: 30px; display: flex; gap: 7px; align-items: center; padding: 0 14px; background: #F5F5F7; border-bottom: 1px solid rgba(0,0,0,0.14)"><span style="width: 10px; height: 10px; border-radius: 50%; background: #D2D2D7"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #D2D2D7"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #D2D2D7"></span></div>
+<img data-vimg src="assets/scroll-doc.webp" alt="A long article with the color-coded rail on the right" style="width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top left; display: block">
+</div>
+<figcaption data-vcap style="font-size: 14px; color: #6E6E73">The article page: the rail on the right maps every part of the page.</figcaption>
+</figure>
+</div>
+</div>
+</section>
+<section style="max-width: 1120px; margin: 0 auto; padding: 96px 40px 0; display: flex; flex-wrap: wrap; gap: 32px">
+<p style="flex: 0 0 180px; margin: 0; display: flex; align-items: baseline; gap: 8px; font-family: JetBrains Mono, ui-monospace, Menlo, monospace; font-size: 12px; font-weight: 500; letter-spacing: 0.08em; color: #1D1D1F"><span aria-hidden="true" style="width: 8px; height: 8px; flex: none; border-radius: 50%; background: #1F8A84"></span><span>07 · HONEST LIMITS</span></p>
+<div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<h2>What I can’t claim</h2>
+<p style="margin: 0; color: #424245">The 20 sessions used the November build, so the final version has not been tested. The comparison against a plain scrollbar was approved but has not been run. The four counts above are the only numbers I have: there are no task times or success rates. Both pages are fictional study content. The rule for saving a place is still fuzzy, and Back and Forward are a negative result so far.</p>
+</div>
+</section>
+<section style="max-width: 1120px; margin: 0 auto; padding: 96px 40px 0; display: flex; flex-wrap: wrap; gap: 32px">
+<p style="flex: 0 0 180px; margin: 0; display: flex; align-items: baseline; gap: 8px; font-family: JetBrains Mono, ui-monospace, Menlo, monospace; font-size: 12px; font-weight: 500; letter-spacing: 0.08em; color: #1D1D1F"><span aria-hidden="true" style="width: 8px; height: 8px; flex: none; border-radius: 50%; background: #1F8A84"></span><span>08 · NEXT</span></p>
+<div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<h2>What I’d do next</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 12px">
+<div style="background: #FFFFFF; border: 1px solid rgba(0,0,0,0.14); border-radius: 20px; padding: 22px; display: flex; flex-direction: column; gap: 6px"><h3>Test the final version</h3><p style="margin: 0; font-size: 15px; color: #424245">The December redesign answers the findings on paper. The next sessions should show whether people now find the outline and read Back correctly.</p></div>
+<div style="background: #FFFFFF; border: 1px solid rgba(0,0,0,0.14); border-radius: 20px; padding: 22px; display: flex; flex-direction: column; gap: 6px"><h3>Run the comparison</h3><p style="margin: 0; font-size: 15px; color: #424245">The approved second phase puts the same pages side by side with the AI on and off.</p></div>
+<div style="background: #FFFFFF; border: 1px solid rgba(0,0,0,0.14); border-radius: 20px; padding: 22px; display: flex; flex-direction: column; gap: 6px"><h3>Try much longer pages</h3><p style="margin: 0; font-size: 15px; color: #424245">Participants expected Back and Forward to matter on longer pages than the ones I tested.</p></div>
+</div>
+</div>
+</section>
+<section style="max-width: 1120px; margin: 0 auto; padding: 96px 40px 0; display: flex; flex-wrap: wrap; gap: 32px">
+<p style="flex: 0 0 180px; margin: 0; display: flex; align-items: baseline; gap: 8px; font-family: JetBrains Mono, ui-monospace, Menlo, monospace; font-size: 12px; font-weight: 500; letter-spacing: 0.08em; color: #1D1D1F"><span aria-hidden="true" style="width: 8px; height: 8px; flex: none; border-radius: 50%; background: #1F8A84"></span><span>09 · REFLECTION</span></p>
+<div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<h2>What I’d take to the next product</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 12px">
+<div style="background: #FFFFFF; border: 1px solid rgba(0,0,0,0.14); border-radius: 20px; padding: 22px; display: flex; flex-direction: column; gap: 6px"><h3>Discoverability beats capability</h3><p style="margin: 0; font-size: 15px; color: #424245">A feature nobody finds does not exist. I would test the controls before polishing the AI.</p></div>
+<div style="background: #FFFFFF; border: 1px solid rgba(0,0,0,0.14); border-radius: 20px; padding: 22px; display: flex; flex-direction: column; gap: 6px"><h3>The AI wait is a cost</h3><p style="margin: 0; font-size: 15px; color: #424245">Every call has to buy something a click could not.</p></div>
+<div style="background: #FFFFFF; border: 1px solid rgba(0,0,0,0.14); border-radius: 20px; padding: 22px; display: flex; flex-direction: column; gap: 6px"><h3>Negative results are results</h3><p style="margin: 0; font-size: 15px; color: #424245">Knowing where Back and Forward did not help is as useful as knowing where the outline did.</p></div>
+</div>
+</div>
+</section>
+<nav aria-label="Next project" style="max-width: 1120px; margin: 0 auto; padding: 96px 40px 96px">
+<a href="asl-master.html" style="display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between; border-radius: 28px; background: #F5F5F7; padding: 40px; color: #1D1D1F; text-decoration: none">
+<span style="display: flex; flex-direction: column; gap: 4px"><p style="margin: 0; font-family: JetBrains Mono, ui-monospace, Menlo, monospace; font-size: 12px; font-weight: 500; letter-spacing: 0.08em; color: #1D1D1F">NEXT · HANDS</p><span style="font-family: 'Inter Tight', Inter, system-ui, sans-serif; font-weight: 700; font-size: 36px; letter-spacing: -0.035em">ASL Master</span></span>
+<span aria-hidden="true" style="font-size: 32px">→</span>
+</a>
+</nav>
+<footer style="padding: 24px 24px 56px; background: linear-gradient(180deg, #FFFFFF 0%, #F5F5F7 100%)">
+<div style="max-width: 1080px; margin: 0 auto; padding: 36px 40px; border-radius: 32px; background: rgba(255,255,255,0.62); backdrop-filter: saturate(180%) blur(24px); border: 1px solid rgba(255,255,255,0.9); box-shadow: 0 20px 60px rgba(0,0,0,0.10), inset 0 1px 0 rgba(255,255,255,0.9); display: flex; flex-wrap: wrap; gap: 24px; align-items: center; justify-content: space-between">
+<div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-weight: 600; font-size: 36px; line-height: 1.05; letter-spacing: -0.035em">Say <em style="font-family: 'Instrument Serif', 'Times New Roman', serif; font-style: italic; font-weight: 400; letter-spacing: -0.02em; color: #1D1D1F">hello.</em></p>
+<p style="margin: 0; font-size: 16px; line-height: 1.5; color: #424245">I graduate in December 2026 and I’m looking for AI product, design and engineering roles.</p>
+</div>
+<p style="margin: 0; display: flex; flex-wrap: wrap; gap: 10px; font-size: 15px">
+<a href="mailto:gaodegao35@gmail.com" style="padding: 12px 20px; border-radius: 999px; background: #1D1D1F; color: #FFFFFF; font-weight: 600; text-decoration: none">gaodegao35@gmail.com</a>
+<a href="https://www.linkedin.com/in/gaodegao/" style="padding: 11px 18px; border-radius: 999px; background: rgba(255,255,255,0.7); border: 1px solid rgba(0,0,0,0.14); color: #1D1D1F; font-weight: 600; text-decoration: none">LinkedIn ↗</a>
+<a href="https://github.com/gaodegao35" style="padding: 11px 18px; border-radius: 999px; background: rgba(255,255,255,0.7); border: 1px solid rgba(0,0,0,0.14); color: #1D1D1F; font-weight: 600; text-decoration: none">GitHub ↗</a>
+</p>
+</div>
+</footer>
+</div>
+<script id="page-data" type="application/json">{"view": [{"title": "Labeled rail", "desc": "The rail replaces the scrollbar; each mark is one part, colored by content type.", "src": "assets/scroll-doc.webp", "alt": "A long article with the color-coded rail on the right", "caption": "The article page: the rail on the right maps every part of the page."}, {"title": "Long AI chats", "desc": "The same rail on a 60-message chat, where code and tables are easy to lose.", "src": "assets/scroll-chat2.webp", "alt": "A long AI chat with the rail on the right", "caption": "The chat page: green marks are code, amber marks are tables."}, {"title": "Search, two ways", "desc": "Exact words runs instantly with no AI; ✦ Related asks the AI for passages with the same meaning.", "src": "assets/scroll-search.webp", "alt": "Search results for shade with 14 exact matches highlighted on the page and the rail", "caption": "Exact words: every match is listed, highlighted on the page and ringed on the rail."}, {"title": "Back and Forward", "desc": "Return to where you jumped from or lingered, then undo it.", "src": "assets/scroll-doc.webp", "alt": "Back and Forward buttons at the top left of the article", "caption": "Back and Forward sit at the top left of every page."}], "view2": [{"num": "SEP", "title": "Version 0 · about eight features", "desc": "A marker rail beside the real scrollbar, find by meaning, a speed ticker, waypoints, pins and reference chips. Only two needed AI.", "src": "assets/sv0.webp", "alt": "September prototype: a long generated document with a thin rail of small colored markers beside the scrollbar", "caption": "September: small markers beside the browser’s own scrollbar. Captured from the Sep 30 commit."}, {"num": "OCT", "title": "Version 1 · four features", "desc": "The rail becomes the scrollbar. Segments are sized by content and colored by type; AI writes the labels.", "src": "assets/sv1-ai-hover.webp", "alt": "October build: a chat page whose scrollbar has opened into a list of AI-written labels, with badges for pictures, code and tables", "caption": "October: the first IRB study app, with its AI labels open. Captured from the Oct 28 commit."}, {"num": "NOV", "title": "Version 2 · the build I tested", "desc": "Much longer pages, an outline that opens on click, Previous spot and Next spot.", "src": "assets/sv2.webp", "alt": "November build: a long chat with Previous spot and Next spot buttons and a small menu icon above the rail", "caption": "November: the build used in the sessions. Captured from the Nov 18 commit."}, {"num": "DEC", "title": "Version 3 · final", "desc": "A visible arrow for the outline, Exact and Related search tabs, Back and Forward.", "src": "assets/scroll-search.webp", "alt": "Final build with search tabs and Back and Forward", "caption": "December 1: the redesign that came out of the sessions."}]}</script>
+<script src="site.js" defer></script>
+</body>
+</html>

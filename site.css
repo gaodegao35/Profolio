@@ -1,0 +1,45 @@
+/* Layout fixes that make the fixed desktop design fluid. Page styling itself is inline in each page. */
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+html, body { overflow-x: hidden; }
+img { max-width: 100%; }
+button { font: inherit; }
+a:focus-visible, button:focus-visible { outline: 2px solid #0071E3; outline-offset: 3px; }
+[data-avatar] { -webkit-user-drag: none; }
+
+/* Homepage hero: stacked below 1180px */
+@media (max-width: 1180px) {
+  .hero { height: auto !important; margin-top: 0 !important; padding: 28px 20px 48px; display: flex; flex-direction: column; align-items: center; gap: 28px; }
+  .hero-word { top: 60px !important; font-size: 28vw !important; }
+  .hero-stage { position: relative !important; left: auto !important; top: auto !important; margin: 0 auto 64px !important; flex: none; }
+  .hero-copy, .hero-cta { position: static !important; width: auto !important; max-width: 560px; align-items: center !important; text-align: center; }
+  .hero-cta p { justify-content: center; }
+}
+/* Phones and small tablets: smaller avatar, labels become a list of links */
+@media (max-width: 900px) {
+  .hero-stage { zoom: 0.62; margin-bottom: 96px !important; }
+  .hero-stage [data-hot] { display: none !important; }
+  .hero-links { display: flex !important; }
+  .hero-cta > p:first-child { display: none; }
+  header nav { display: none !important; }
+  header > div { gap: 10px !important; padding-left: 16px !important; flex-wrap: nowrap !important; }
+  header > div > a:first-child { font-size: 21px !important; white-space: nowrap; }
+  header > div > a:last-child { font-size: 13px !important; padding: 8px 12px !important; white-space: nowrap; }
+  #path ol { gap: 30px 32px !important; }
+}
+@media (max-width: 760px) {
+  section, nav[aria-label="Next project"] { padding-left: 20px !important; padding-right: 20px !important; }
+  body > div > section + section { padding-top: 64px !important; }
+  #listen > div, footer > div { padding-left: 22px !important; padding-right: 22px !important; }
+  h2 { font-size: 30px !important; }
+  .stage { padding: 20px 20px 0 !important; border-radius: 20px !important; }
+  .car { margin-left: -20px !important; margin-right: -20px !important; }
+  .car-arrow { width: 40px !important; height: 40px !important; font-size: 18px !important; }
+  .car-arrow[data-prev] { left: 8px !important; }
+  .car-arrow[data-next] { right: 8px !important; }
+  nav[aria-label="Next project"] a { padding: 28px 22px !important; }
+}
+@media (max-width: 900px) and (min-width: 761px) {
+  .car-arrow[data-prev] { left: 64px !important; }
+  .car-arrow[data-next] { right: 64px !important; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } [data-card] { transition: none !important; } }
