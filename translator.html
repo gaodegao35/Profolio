@@ -50,7 +50,8 @@ h3{font-family:'Inter Tight',Inter,system-ui,sans-serif;font-weight:700;font-siz
 </section>
 <section aria-label="Summary" style="max-width: 1120px; margin: 0 auto; padding: 72px 40px 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 20px">
 <div style="background: #FFFFFF; border: 1px solid rgba(0,0,0,0.14); border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 10px"><p style="margin: 0; font-family: JetBrains Mono, ui-monospace, Menlo, monospace; font-size: 12px; font-weight: 500; letter-spacing: 0.08em; color: #6E6E73">THE PROBLEM</p><p style="margin: 0">Translators get the words right but the tone wrong: the wrong politeness level in Korean or Japanese, or a message that sounds stiff to a friend.</p></div>
-<div style="background: #FFFFFF; border: 1px solid rgba(0,0,0,0.14); border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 10px"><p style="margin: 0; font-family: JetBrains Mono, ui-monospace, Menlo, monospace; font-size: 12px; font-weight: 500; letter-spacing: 0.08em; color: #6E6E73">WHAT I DID</p><p style="margin: 0">Designed and built the whole product: tone settings per language, the chat, voice, saved phrases and an iOS app.</p></div>
+<div style="background: #FFFFFF; border: 1px solid rgba(0,0,0,0.14); border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 10px"><p style="margin: 0; font-family: JetBrains Mono, ui-monospace, Menlo, monospace; font-size: 12px; font-weight: 500; letter-spacing: 0.08em; color: #6E6E73">WHY I BUILT IT</p><p style="margin: 0">For fan calls: one-to-one video calls between K-pop fans and idols. Fans from other countries prepare what they will say, and a regular translator makes it sound strange because it has no tone.</p></div>
+<div style="background: #FFFFFF; border: 1px solid rgba(0,0,0,0.14); border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 10px"><p style="margin: 0; font-family: JetBrains Mono, ui-monospace, Menlo, monospace; font-size: 12px; font-weight: 500; letter-spacing: 0.08em; color: #6E6E73">WHAT I DID</p><p style="margin: 0">Designed and built the whole product: tone settings per language, the chat, voices that match the tone, saved phrases and an iOS app.</p></div>
 </section>
 <section style="max-width: 1120px; margin: 0 auto; padding: 96px 40px 0; display: flex; flex-wrap: wrap; gap: 32px">
 <p style="flex: 0 0 180px; margin: 0; display: flex; align-items: baseline; gap: 8px; font-family: JetBrains Mono, ui-monospace, Menlo, monospace; font-size: 12px; font-weight: 500; letter-spacing: 0.08em; color: #1D1D1F"><span aria-hidden="true" style="width: 8px; height: 8px; flex: none; border-radius: 50%; background: #936635"></span><span>01 · TRY THE IDEA</span></p>
@@ -102,12 +103,38 @@ h3{font-family:'Inter Tight',Inter,system-ui,sans-serif;font-weight:700;font-siz
 <section style="max-width: 1120px; margin: 0 auto; padding: 96px 40px 0; display: flex; flex-wrap: wrap; gap: 32px">
 <p style="flex: 0 0 180px; margin: 0; display: flex; align-items: baseline; gap: 8px; font-family: JetBrains Mono, ui-monospace, Menlo, monospace; font-size: 12px; font-weight: 500; letter-spacing: 0.08em; color: #1D1D1F"><span aria-hidden="true" style="width: 8px; height: 8px; flex: none; border-radius: 50%; background: #936635"></span><span>03 · DESIGN DECISIONS</span></p>
 <div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
-<h2>What changed, and why</h2>
-<article style="background: #FFFFFF; border: 1px solid rgba(0,0,0,0.14); border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 10px">
-<h3>No Google sign-in on iPhone</h3>
-<p style="margin: 0; font-size: 15px; color: #424245"><strong style="color: #1D1D1F">What changed:</strong> The iOS app uses email sign-in only.</p>
-<p style="margin: 0; font-size: 15px; color: #424245"><strong style="color: #1D1D1F">Why:</strong> Google blocks sign-in inside embedded app web views, so the button could not work there.</p>
-</article>
+<h2>Four choices, and why</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 12px">
+<div style="background: #FFFFFF; border: 1px solid rgba(0,0,0,0.14); border-radius: 20px; padding: 22px; display: flex; flex-direction: column; gap: 6px"><h3>Tone belongs to the chat</h3><p style="margin: 0; font-size: 15px; color: #424245">Tone, style and role are set once per conversation, not per message. Tone depends on who you are talking to, and one chat is one person.</p></div>
+<div style="background: #FFFFFF; border: 1px solid rgba(0,0,0,0.14); border-radius: 20px; padding: 22px; display: flex; flex-direction: column; gap: 6px"><h3>The voice follows the tone</h3><p style="margin: 0; font-size: 15px; color: #424245">Read-aloud picks a voice by the tone you chose, such as a happy voice or a slightly sad one, unless you pick one yourself.</p></div>
+<div style="background: #FFFFFF; border: 1px solid rgba(0,0,0,0.14); border-radius: 20px; padding: 22px; display: flex; flex-direction: column; gap: 6px"><h3>Save, then practise</h3><p style="margin: 0; font-size: 15px; color: #424245">Any translation can be starred into Collections and reviewed as flashcards. The app is for preparing before a call, so saved lines are what you rehearse.</p></div>
+<div style="background: #FFFFFF; border: 1px solid rgba(0,0,0,0.14); border-radius: 20px; padding: 22px; display: flex; flex-direction: column; gap: 6px"><h3>No Google sign-in on iPhone</h3><p style="margin: 0; font-size: 15px; color: #424245">The iOS app uses email sign-in only. Google blocks sign-in inside embedded app web views, so the button could not work there.</p></div>
+</div>
+</div>
+</section>
+<section style="max-width: 1120px; margin: 0 auto; padding: 96px 40px 0; display: flex; flex-wrap: wrap; gap: 32px">
+<p style="flex: 0 0 180px; margin: 0; display: flex; align-items: baseline; gap: 8px; font-family: JetBrains Mono, ui-monospace, Menlo, monospace; font-size: 12px; font-weight: 500; letter-spacing: 0.08em; color: #1D1D1F"><span aria-hidden="true" style="width: 8px; height: 8px; flex: none; border-radius: 50%; background: #936635"></span><span>04 · PEOPLE</span></p>
+<div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<h2>Who it’s for</h2>
+<dl style="margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 12px; font-size: 15px">
+<div style="background: #FFFFFF; border: 1px solid rgba(0,0,0,0.14); border-radius: 20px; padding: 20px"><dt style="color: #6E6E73">Built for</dt><dd style="margin: 4px 0 0; font-weight: 600">K-pop fans preparing for a fan call with an idol</dd></div>
+<div style="background: #FFFFFF; border: 1px solid rgba(0,0,0,0.14); border-radius: 20px; padding: 20px"><dt style="color: #6E6E73">Also for</dt><dd style="margin: 4px 0 0; font-weight: 600">Travellers: in a restaurant, in a shop or on the street, you use a different tone with each person</dd></div>
+<div style="background: #FFFFFF; border: 1px solid rgba(0,0,0,0.14); border-radius: 20px; padding: 20px"><dt style="color: #6E6E73">Users so far</dt><dd style="margin: 4px 0 0; font-weight: 600">No outside users yet</dd></div>
+</dl>
+</div>
+</section>
+<section style="max-width: 1120px; margin: 0 auto; padding: 96px 40px 0; display: flex; flex-wrap: wrap; gap: 32px">
+<p style="flex: 0 0 180px; margin: 0; display: flex; align-items: baseline; gap: 8px; font-family: JetBrains Mono, ui-monospace, Menlo, monospace; font-size: 12px; font-weight: 500; letter-spacing: 0.08em; color: #1D1D1F"><span aria-hidden="true" style="width: 8px; height: 8px; flex: none; border-radius: 50%; background: #936635"></span><span>05 · HONEST LIMITS</span></p>
+<div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<h2>What it can’t do yet</h2>
+<p style="margin: 0; color: #424245">It has not been tested with users. I have not measured how often the tone comes out right; quality depends on the model.</p>
+</div>
+</section>
+<section style="max-width: 1120px; margin: 0 auto; padding: 96px 40px 0; display: flex; flex-wrap: wrap; gap: 32px">
+<p style="flex: 0 0 180px; margin: 0; display: flex; align-items: baseline; gap: 8px; font-family: JetBrains Mono, ui-monospace, Menlo, monospace; font-size: 12px; font-weight: 500; letter-spacing: 0.08em; color: #1D1D1F"><span aria-hidden="true" style="width: 8px; height: 8px; flex: none; border-radius: 50%; background: #936635"></span><span>06 · NEXT</span></p>
+<div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<h2>What I’d do next</h2>
+<p style="margin: 0; color: #424245">More voice models, so more tones have a voice that fits them. That is what I am working on now.</p>
 </div>
 </section>
 <nav aria-label="Next project" style="max-width: 1120px; margin: 0 auto; padding: 96px 40px 96px">
@@ -126,6 +153,7 @@ h3{font-family:'Inter Tight',Inter,system-ui,sans-serif;font-weight:700;font-siz
 <a href="mailto:gaodegao35@gmail.com" style="padding: 12px 20px; border-radius: 999px; background: #1D1D1F; color: #FFFFFF; font-weight: 600; text-decoration: none" target="_blank" rel="noopener noreferrer">gaodegao35@gmail.com</a>
 <a href="https://www.linkedin.com/in/gaodegao/" style="padding: 11px 18px; border-radius: 999px; background: rgba(255,255,255,0.7); border: 1px solid rgba(0,0,0,0.14); color: #1D1D1F; font-weight: 600; text-decoration: none" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
 <a href="https://github.com/gaodegao35" style="padding: 11px 18px; border-radius: 999px; background: rgba(255,255,255,0.7); border: 1px solid rgba(0,0,0,0.14); color: #1D1D1F; font-weight: 600; text-decoration: none" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+<a href="Gaode-Gao-Resume.pdf" style="padding: 11px 18px; border-radius: 999px; background: rgba(255,255,255,0.7); border: 1px solid rgba(0,0,0,0.14); color: #1D1D1F; font-weight: 600; text-decoration: none" target="_blank" rel="noopener noreferrer">Résumé ↗</a>
 </p>
 </div>
 </footer>

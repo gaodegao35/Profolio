@@ -16,8 +16,9 @@ It is a plain static site: HTML, one stylesheet and one script. There is no buil
 | `cover-letter-agent.html` | Cover Letter Agent |
 | `translator.html` | Tone-aware Translator |
 | `word2world.html` | Word2World |
+| `brand.html` | A consumer brand |
 
-`site.css` holds the rules that adapt the layout to phones, tablets and large screens. `site.js` runs the avatar turntable, the project carousel, the screenshot viewers and the tone demo. Images are in `assets/`.
+`site.css` holds the rules that adapt the layout to phones, tablets and large screens. `site.js` runs the avatar turntable, the project carousel, the screenshot viewers and the tone demo. Images are in `assets/`. `Gaode-Gao-Resume.pdf` is the résumé linked from the nav and the footer; replace the file to update it.
 
 ## Run it locally
 
