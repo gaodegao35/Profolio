@@ -36,6 +36,10 @@ Import this repository in Vercel with the framework preset "Other" and no build 
 
 Every page asks search engines not to list the site: a `noindex` meta tag in each page and an `X-Robots-Tag` header set in `vercel.json`. `robots.txt` still allows crawling, because a crawler has to load a page to see that rule. To make the site searchable again, remove the meta tag from each page and the `headers` block from `vercel.json`.
 
+## Visitor analytics
+
+Every page loads the Umami Cloud script, which records page views with the visitor's country, region and city and sets no cookies. It only records on `gaodegao.me` and `www.gaodegao.me` (the `data-domains` attribute), so local previews are not counted. The dashboard is at https://cloud.umami.is. To stop tracking, remove the Umami `<script>` line from each page.
+
 ## Credits
 
 - The avatar turnaround (`assets/turn.webp`) was rendered from a 3D model generated with [Tripo AI](https://www.tripo3d.ai) from an illustration of mine. The model is shared under CC BY 4.0.
