@@ -1,6 +1,6 @@
 # Gaode Gao · Portfolio
 
-The portfolio of Gaode Gao: product designer and engineer, Carnegie Mellon HCII.
+The portfolio of Gaode Gao, Carnegie Mellon HCII: AI products designed, built and tested with the people they are for.
 
 It is a plain static site: HTML, one stylesheet and one script. There is no build step and nothing to install.
 
