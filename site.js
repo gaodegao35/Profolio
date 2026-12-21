@@ -77,6 +77,35 @@
     var tx = null;
     car.addEventListener('touchstart', function (e) { tx = e.touches[0].clientX; }, { passive: true });
     car.addEventListener('touchend', function (e) { if (tx === null) return; var dx = e.changedTouches[0].clientX - tx; tx = null; if (Math.abs(dx) > 40) show(sel + (dx < 0 ? 1 : -1)); });
+    /* sideways scrolling with a trackpad or a mouse wheel (vertical scrolling is left alone) */
+    var wheelSum = 0, wheelLast = 0, wheelLock = 0;
+    car.addEventListener('wheel', function (e) {
+      if (Math.abs(e.deltaX) <= Math.abs(e.deltaY)) return;
+      e.preventDefault();
+      var now = Date.now();
+      if (now - wheelLast > 250) wheelSum = 0;
+      wheelLast = now;
+      if (now < wheelLock) return;
+      wheelSum += e.deltaX;
+      if (Math.abs(wheelSum) > 50) { show(sel + (wheelSum > 0 ? 1 : -1)); wheelSum = 0; wheelLock = now + 650; }
+    }, { passive: false });
+    /* dragging with the mouse */
+    var dragFrom = null, dragged = false;
+    car.addEventListener('pointerdown', function (e) {
+      if (e.pointerType === 'touch' || e.button !== 0 || e.target.closest('[data-prev],[data-next]')) return;
+      dragFrom = e.clientX; dragged = false;
+    });
+    window.addEventListener('pointermove', function (e) {
+      if (dragFrom !== null && Math.abs(e.clientX - dragFrom) > 8) { dragged = true; car.style.cursor = 'grabbing'; }
+    });
+    window.addEventListener('pointerup', function (e) {
+      if (dragFrom === null) return;
+      var dx = e.clientX - dragFrom; dragFrom = null; car.style.cursor = '';
+      if (dragged && Math.abs(dx) > 50) show(sel + (dx < 0 ? 1 : -1));
+      if (dragged) setTimeout(function () { dragged = false; }, 0);
+    });
+    car.addEventListener('click', function (e) { if (dragged) { e.preventDefault(); e.stopPropagation(); } }, true);
+    car.addEventListener('dragstart', function (e) { e.preventDefault(); });
     car.addEventListener('keydown', function (e) { if (e.key === 'ArrowLeft') show(sel - 1); if (e.key === 'ArrowRight') show(sel + 1); });
     show(0);
   }
