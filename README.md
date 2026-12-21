@@ -11,7 +11,7 @@ It is a plain static site: HTML, one stylesheet and one script. There is no buil
 | `index.html` | Homepage: avatar, project carousel, research, more projects, path |
 | `calculus.html` | Calculus Teachable Agent |
 | `intelligent-scrolling.html` | Intelligent Scrolling |
-| `accounting.html` | Accounting, Reimagined |
+| `accounting.html` | Interactive Accounting Course & AI Danny |
 | `asl-master.html` | ASL Master |
 | `cover-letter-agent.html` | Cover Letter Agent |
 | `translator.html` | Tone-aware Translator |

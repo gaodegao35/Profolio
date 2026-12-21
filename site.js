@@ -59,7 +59,7 @@
         c.setAttribute('aria-current', a === 0 ? 'true' : 'false');
       });
       dots.forEach(function (d, k) {
-        d.style.width = (k === sel ? 28 : 8) + 'px'; d.style.background = k === sel ? '#1D1D1F' : '#D2D2D7';
+        var bar = d.firstElementChild || d; bar.style.width = (k === sel ? 28 : 8) + 'px'; bar.style.backgroundColor = k === sel ? '#1D1D1F' : '#D2D2D7';
         d.setAttribute('aria-selected', k === sel ? 'true' : 'false');
       });
       var p = D.proj[sel];
